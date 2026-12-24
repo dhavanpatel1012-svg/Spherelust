@@ -1,0 +1,6 @@
+# Supabase CLI configuration for WanderLust (jrqamvqjvgrawmcezeax)
+[functions.submit-enquiry]
+verify_jwt = false
+
+[functions.admin-verify]
+verify_jwt = true
