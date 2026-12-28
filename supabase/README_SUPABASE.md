@@ -7,7 +7,7 @@ This project is connected directly to your live **WanderLust** Supabase project 
 Copy `.env.example` to `.env.local` (never commit `.env.local`):
 
 ```env
-VITE_SUPABASE_URL=https://jrqamvqjvgrawmcezeax.supabase.co
+VITE_SUPABASE_URL=https://your-project-ref.supabase.co
 VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_...
 VITE_ADMIN_CONTACT_EMAIL=concierge@spherelust.travel
 VITE_SUPPORT_WHATSAPP=919876543210
